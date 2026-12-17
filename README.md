@@ -2,6 +2,7 @@
 
 **Student:** Kareem Khaled  
 **Track:** Route Academy — AI/ML Classification Mini-Project  
+**Live Deployed App (Streamlit Community Cloud):** https://dj5knpdre5ghuanex76feo.streamlit.app/  
 **Dataset:** IBM Telco Customer Churn (`data/Telco-Customer-Churn.csv` — 7,043 records, 21 columns)
 
 ## Project Overview
